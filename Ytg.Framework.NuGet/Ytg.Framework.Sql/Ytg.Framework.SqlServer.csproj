@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Version>10.0.1.0</Version>
+    <FileVersion>10.0.1.0</FileVersion>
+    <Authors>Yocum Technology Group</Authors>
+    <Company>Yocum Technology Group</Company>
+    <Product>Ytg.Framework.Sql</Product>
+    <Description>Contains core SqlServer database components</Description>
+    <Copyright>Copyright © 2026 Yocum Technology Group LLC</Copyright>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Yocum-Technology-Group-LLC/ytg-framework</RepositoryUrl>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Ytg.Framework.Sql</PackageId>
+    <PackageVersion>10.0.1</PackageVersion>
+    <PackageTitle>YTG Framework.Sql</PackageTitle>
+    <PackageAuthors>Yocum Technology Group</PackageAuthors>
+    <PackageOwners>Yocum Technology Group</PackageOwners>
+    <PackageProjectUrl>https://dev.azure.com/ytg-dev/Ytg.Framework</PackageProjectUrl>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageDescription>Core library for all other YTG packages.</PackageDescription>
+    <PackageReleaseNotes>Support for .NET 10 and CSLA 10.0 and latest nuget package versions</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.72" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0" />
+    <PackageReference Include="Microsoft.SqlServer.Types" Version="170.1000.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ytg.Framework.ConnectionManager\Ytg.Framework.ConnectionManager.csproj" />
+    <ProjectReference Include="..\Ytg.Framework\Ytg.Framework.csproj" />
+  </ItemGroup>
+
+</Project>
